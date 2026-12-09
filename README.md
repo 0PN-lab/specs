@@ -149,7 +149,6 @@ See [LICENSE.md](./LICENSE.md) for full terms.
 
 - 🧪 [**TPI-R Methodology**](https://github.com/0pn-lab/tpi-methodology): Transparency Performance Indicators (regulatory-grade)
 - 🤖 [**0PN-AI**](https://github.com/0pn-lab/0pn-ai): Controller-side transparency machine (Q1-Q2 2026)
-- 🔐 [**Priv8AI**](https://github.com/0pn-lab/priv8ai): Personal-side PII Principal AI (Q2-Q4 2026)
 - 📦 [**Implementation Guides**](https://github.com/0pn-lab/implementation-guides): Project Kits for tiered rollout
 - 🌐 [**ISO/IEC 27560-2**](https://github.com/0pn-lab/iso-27560-2-clean-ai): Clean-AI training data provenance (future)
 
